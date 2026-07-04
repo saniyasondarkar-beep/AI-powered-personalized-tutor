@@ -32,7 +32,7 @@ LayerTechnologyLanguagePythonAI EngineGroq API (LLaMA model)ArchitectureModular 
 
 1. Clone the repository
 
-bashgit clone https://github.com/saurabhvairagade15-oss/ai-tutor-groq.git
+bashgit clone https://github.com/saniyasondarkar-beep/ai-tutor-groq.git
 cd ai-tutor-groq
 
 2. Install dependencies
